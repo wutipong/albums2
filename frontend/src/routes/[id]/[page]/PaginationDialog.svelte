@@ -1,13 +1,7 @@
 <script lang="ts">
 	import Icon from '#lib/components/Icon.svelte';
 	import { goto } from '$app/navigation';
-	import {
-		mdiPageFirst,
-		mdiChevronLeft,
-		mdiChevronRight,
-		mdiPageLast,
-		mdiPlay,
-	} from '@mdi/js';
+	import { mdiPageFirst, mdiChevronLeft, mdiChevronRight, mdiPageLast, mdiPlay } from '@mdi/js';
 
 	let { currentPage = 1, totalPage = 0, createLink = (_n: number) => {} } = $props();
 	let customPage = $derived(currentPage);
@@ -30,7 +24,7 @@
 					<Icon path={mdiPlay} />
 				</button>
 			</label>
-			<div class="join mt-3 grid	 grid-cols-4">
+			<div class="join mt-3 grid grid-cols-4">
 				<button class="btn join-item flex-none" onclick={() => goto(createLink(1))}>
 					<Icon path={mdiPageFirst} />
 					<div class="text hidden sm:block">First</div></button

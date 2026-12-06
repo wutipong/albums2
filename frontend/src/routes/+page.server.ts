@@ -21,7 +21,7 @@ export const load: PageServerLoad = async ({ locals }: PageServerLoadEvent) => {
 			cover_url = generateImageUrl({
 				endpoint: IMGPROXY_URL,
 				url: `s3://${S3_BUCKET}/${c.cover}`,
-				options: { 
+				options: {
 					resizing_type: 'fill',
 					width: 300,
 					height: 450,

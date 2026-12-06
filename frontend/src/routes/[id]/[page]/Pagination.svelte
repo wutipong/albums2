@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
 	import Icon from '#lib/components/Icon.svelte';
-	import { mdiPageFirst, mdiPageLast, mdiDotsVertical, mdiBookOpenPageVariant } from '@mdi/js';
+	import { mdiPageFirst, mdiPageLast, mdiDotsVertical, mdiBookOpenPageVariant, mdiChevronLeft, mdiChevronRight } from '@mdi/js';
 	import { goto } from '$app/navigation';
 	import PaginationDialog from './PaginationDialog.svelte';
 	import type { RouteId } from '$app/types';
@@ -61,10 +61,37 @@
 	</div>
 </div>
 
-<div class="fixed bottom-0 w-full h-16 flex md:hidden bg-base-100">
-	<button class="btn m-auto w-full h-full" onclick={() => customInput.showModal()}>
-		<Icon path={mdiBookOpenPageVariant} /> Move to page
-	</button>
+<div class="fixed bottom-0 w-full bg-base-100 md:hidden">
+	<div class="join grid h-full w-full grid-cols-4">
+		<button 
+			class="btn join-item" 
+			disabled={currentPage -1 < 1} 
+			onclick={() => goto(createLink(currentPage - 1))}>
+			<Icon path={mdiChevronLeft} />
+		</button>
+
+		<button 
+			class="btn btn-active join-item btn-primary" 
+			onclick={() => goto(createLink(currentPage))}
+		>
+			{currentPage}
+		</button>
+
+		<button 
+			class="btn join-item" 
+			onclick={() => customInput.showModal()}
+		>
+			<Icon path={mdiDotsVertical} />
+		</button>
+
+		<button 
+			class="btn join-item" 
+			disabled={currentPage + 1 > totalPage-1} 
+			onclick={() => goto(createLink(currentPage + 1))}
+		>
+			<Icon path={mdiChevronRight} />
+		</button>		
+	</div>
 </div>
 
 <PaginationDialog bind:this={customInput} {currentPage} {totalPage} {createLink} />

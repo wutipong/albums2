@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
 	import Icon from '#lib/components/Icon.svelte';
-	import { mdiPageFirst, mdiPageLast, mdiDotsVertical } from '@mdi/js';
+	import { mdiPageFirst, mdiPageLast, mdiDotsVertical, mdiBookOpenPageVariant } from '@mdi/js';
 	import { goto } from '$app/navigation';
 	import PaginationDialog from './PaginationDialog.svelte';
 	import type { RouteId } from '$app/types';
@@ -59,6 +59,12 @@
 			<Icon path={mdiPageLast} />
 		</a>
 	</div>
+</div>
+
+<div class="fixed bottom-0 w-full h-16 flex md:hidden bg-base-100">
+	<button class="btn m-auto w-full h-full" onclick={() => customInput.showModal()}>
+		<Icon path={mdiBookOpenPageVariant} /> Move to page
+	</button>
 </div>
 
 <PaginationDialog bind:this={customInput} {currentPage} {totalPage} {createLink} />

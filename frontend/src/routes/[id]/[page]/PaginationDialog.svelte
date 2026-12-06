@@ -17,7 +17,7 @@
 	<div class="modal-box mx-auto w-full max-w-160">
 		<h3 class="text-lg font-bold">Move to page</h3>
 		<div class="flex flex-col py-4">
-			<label class="input">
+			<label class="input w-full">
 				<input type="number" class="input join" bind:value={customPage} min="1" max={totalPage} />
 				<span class="label flex-1">/ {totalPage}</span>
 				<button class="" onclick={() => goto(createLink(customPage))}>

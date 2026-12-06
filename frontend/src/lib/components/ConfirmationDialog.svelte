@@ -38,7 +38,7 @@
 				<Icon path={mdiClose} />
 				NO
 			</button>
-			<button type="button" class="btn btn-primary rounded-full" onclick={() => finish(true)}>
+			<button type="button" class="btn rounded-full btn-primary" onclick={() => finish(true)}>
 				<Icon path={mdiCheck} />
 				YES
 			</button>

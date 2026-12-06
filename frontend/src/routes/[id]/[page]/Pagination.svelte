@@ -5,13 +5,12 @@
 		mdiPageFirst,
 		mdiPageLast,
 		mdiDotsVertical,
-		mdiBookOpenPageVariant,
 		mdiChevronLeft,
 		mdiChevronRight
 	} from '@mdi/js';
 	import { goto } from '$app/navigation';
 	import PaginationDialog from './PaginationDialog.svelte';
-	import type { RouteId } from '$app/types';
+
 	import { page } from '$app/state';
 
 	interface Props {

@@ -15,6 +15,10 @@ updates:
   directory: "frontend"
   schedule:
     interval: weekly
+  ignore:
+      # Hold off on TS 7 until SvelteKit 3 / svelte-check support TS 7.1
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
 
 - package-ecosystem: "gomod"
   directory: "albums2cli"

@@ -37,7 +37,7 @@
 		"eslint": "^10.14.0",
 		"eslint-config-prettier": "^10.1.8",
 		"eslint-plugin-svelte": "^3.19.0",
-		"globals": "^17.6.0",
+		"globals": "^17.15.0",
 		"magicast": "^0.5.0",
 		"mdsvex": "^0.12.7",
 		"mongodb": "^7.7.0",

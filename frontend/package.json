@@ -45,7 +45,7 @@
 		"prettier-plugin-jsdoc": "^1.8.1",
 		"prettier-plugin-svelte": "^4.2.0",
 		"prettier-plugin-tailwindcss": "^0.8.0",
-		"svelte": "^5.57.2",
+		"svelte": "^5.63.0",
 		"svelte-check": "^4.7.7",
 		"sveltekit-openapi-generator": "^0.1.6",
 		"tailwindcss": "^4.3.4",
